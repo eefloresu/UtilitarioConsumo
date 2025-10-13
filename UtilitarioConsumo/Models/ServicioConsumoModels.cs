@@ -43,6 +43,7 @@ public class BodyConsulta
 {
     public string servicio { get; set; } = string.Empty;
     public List<Identificador> criterios { get; set; } = new();
+    public string codigoEmpresa { get; set; } = string.Empty;
 }
 
 public class ResponseConsultaPagoServicio
